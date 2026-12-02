@@ -101,6 +101,15 @@ After setting up one of them you can install wsdd with
 emerge wsdd
 ```
 
+### openSUSE
+
+wsdd is included in the official package repositories of openSUSE Tumbleweed and
+openSUSE Leap. Thus, it is sufficient to install it via
+
+```
+zypper install wsdd
+```
+
 ## Generic Installation Instructions
 
 No installation steps are required. Just place the wsdd.py file anywhere you
